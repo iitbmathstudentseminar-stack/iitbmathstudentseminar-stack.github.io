@@ -3,7 +3,7 @@
    For year-only records, supply year. durationMins: null when end time is unknown.
    Abstracts are arrays of paragraphs; LaTeX goes between $...$. */
 window.SEMINAR_DATA = {
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-22",
   "upcomingTalk": null,
   "pastTalks": [
     {
@@ -111,7 +111,7 @@ window.SEMINAR_DATA = {
       "topic": "Commutative Algebra",
       "title": "An elementary proof of Grothendieck's Non-Vanishing Theorem and its geometric consequences",
       "abstract": [
-        "Local cohomology serves as a fundamental bridge connecting commutative algebra, algebraic geometry, and homological methods. This presentation explores the structural and geometric foundations of local cohomology through the lens of Grothendieck's Vanishing and Non-Vanishing Theorems. For a finitely generated non-zero module M of Krull dimension d = dim(M) over a Noetherian local ring (R, m, k), local cohomology supported at the maximal ideal satisfies $H^i_{\\mathfrak m}(M)$ = 0 for all i > d, while the top-dimensional module non-vanishes, $H^d_{\\mathfrak m}(M)$ ≠ 0. This result establishes the exact homological characterization of dimension as dim(M) = max{i ≥ 0 ∣ $H^i_{\\mathfrak m}(M)$ ≠ 0}, forming a dual boundary with depth(M) = inf{i ≥ 0 ∣ $H^i_{\\mathfrak m}(M)$ ≠ 0}. We examine the algorithmic computation of these modules via the generalized Čech complex and present an elementary proof of Grothendieck's Non-Vanishing Theorem using prime avoidance and long exact sequence techniques. Furthermore, we discuss the generalization to arbitrary supporting ideals I ⊂ R, explicit monomial basis computations in polynomial rings, and applications to graded k-algebras. Specifically, we highlight how top-dimensional local cohomology governs key invariants in projective geometry, including Serre's sheaf cohomology, the a-invariant, Castelnuovo–Mumford regularity, Cohen–Macaulay conditions, and Matlis duality leading to the canonical module $\\omega_R$ and Grothendieck Local Duality."
+        "Local cohomology serves as a fundamental bridge connecting commutative algebra, algebraic geometry, and homological methods. This presentation explores the structural and geometric foundations of local cohomology through the lens of Grothendieck's Vanishing and Non-Vanishing Theorems. For a finitely generated non-zero module M of Krull dimension $d = \\dim(M)$ over a Noetherian local ring $(R, \\mathfrak{m}, \\mathsf{k})$, local cohomology supported at the maximal ideal satisfies $H^i_{\\mathfrak m}(M)$ = 0 for all i > d, while the top-dimensional module non-vanishes, $H^d_{\\mathfrak m}(M)$ ≠ 0. This result establishes the exact homological characterization of dimension as dim(M) = max{i ≥ 0 ∣ $H^i_{\\mathfrak m}(M)$ ≠ 0}, forming a dual boundary with depth(M) = inf{i ≥ 0 ∣ $H^i_{\\mathfrak m}(M)$ ≠ 0}. We examine the algorithmic computation of these modules via the generalized Čech complex and present an elementary proof of Grothendieck's Non-Vanishing Theorem using prime avoidance and long exact sequence techniques. Furthermore, we discuss the generalization to arbitrary supporting ideals I ⊂ R, explicit monomial basis computations in polynomial rings, and applications to graded k-algebras. Specifically, we highlight how top-dimensional local cohomology governs key invariants in projective geometry, including Serre's sheaf cohomology, the a-invariant, Castelnuovo–Mumford regularity, Cohen–Macaulay conditions, and Matlis duality leading to the canonical module $\\omega_R$ and Grothendieck Local Duality."
       ],
       "note": "",
       "slides": null,
@@ -1577,75 +1577,513 @@ window.SEMINAR_DATA = {
       "source": "https://sites.google.com/iitb.ac.in/students-seminar-mathiitb/schedule/2023-24-autumn"
     },
     {
-      "id": "2023-03-08-deep-makadiya",
-      "start": "2023-03-08",
-      "durationMins": null,
-      "venue": "",
-      "speaker": {
-        "name": "Deep Makadiya",
-        "affiliation": ""
-      },
-      "topic": "Representation Theory",
-      "title": "Representation theory of SL₂(ℂ)",
-      "abstract": [],
-      "note": "",
-      "slides": null,
-      "recording": null,
-      "source": "https://deepmakadiya25.github.io/news.html"
-    },
-    {
-      "id": "2023-omkar-javadekar-lefschetz",
-      "start": null,
-      "durationMins": null,
-      "venue": "",
+      "id": "2023-06-21-omkar-javadekar",
+      "start": "2023-06-21T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
       "speaker": {
         "name": "Omkar Javadekar",
         "affiliation": ""
       },
       "topic": "Commutative Algebra",
       "title": "Lefschetz properties",
-      "abstract": [],
+      "abstract": [
+        "Lefschetz properties arise in several branches of mathematics including algebraic topology, combinatorics, and commutative algebra. In this talk, we will introduce the Weak Lefschetz Property (WLP) and the Strong Lefschetz Property (SLP) for Artinian algebras. We will see examples (and non-examples) of classes of algebras satisfying these properties. In the remaining time, we will see some of the applications of these properties."
+      ],
       "note": "",
       "slides": null,
       "recording": null,
-      "year": 2023,
-      "source": "https://omkarjavadekar.github.io/academics/"
+      "seminarNumber": 27
     },
     {
-      "id": "2022-omkar-javadekar-fta-1",
-      "start": null,
-      "durationMins": null,
-      "venue": "",
+      "id": "2023-06-14-umesh-shankar",
+      "start": "2023-06-14T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Umesh Shankar",
+        "affiliation": ""
+      },
+      "topic": "Combinatorics",
+      "title": "A look at bijective proofs ft. RSK correspondence",
+      "abstract": [
+        "We have seen isomorphisms. We have seen homomorphisms. Now we will look at bijections. The RSK correspondence gives a purely bijective proof of a result from representation theory."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 26
+    },
+    {
+      "id": "2023-06-07-brahadeesh-sankarnarayanan",
+      "start": "2023-06-07T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Brahadeesh Sankarnarayanan",
+        "affiliation": ""
+      },
+      "topic": "Graph Theory",
+      "title": "A \"Proof from THE BOOK\" of the 5-list-colorability of planar graphs",
+      "abstract": [
+        "Paul Erdős liked to speak of \"The Book\", in which God kept the most elegant proofs of each theorem. As Erdős once said, \"You don't have to believe in God, but you should believe in The Book.\" In this talk, I will present one such proof from The Book.",
+        "The problem: take a planar graph, and let each vertex be given a list of five colors. Can you color all the vertices such that each vertex receives a color from its assigned list and adjacent vertices are given different colors?",
+        "This problem was independently considered by Vizing (1976) and by Erdős–Rubin–Taylor (1979). In 1994, Carsten Thomassen published an elegant half-page proof showing that the answer is positive, and we will see this \"Book\" proof in the talk."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 25
+    },
+    {
+      "id": "2023-05-31-suraj-panigrahy",
+      "start": "2023-05-31T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Suraj Panigrahy",
+        "affiliation": ""
+      },
+      "topic": "Geometry & Combinatorics",
+      "title": "Exploring Geometric Conundrums: Three problems on Points in a Plane",
+      "abstract": [
+        "In this seminar, we delve into the fascinating realm of geometric puzzles and challenges, specifically focusing on three intriguing problems involving points on a plane. These problems present captivating scenarios where we examine the possibility of satisfying certain conditions. I shall pose some basic questions to stimulate discussion and engagement. Join us as we embark on this captivating journey into the realm of geometric puzzles."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 24
+    },
+    {
+      "id": "2023-05-24-brahadeesh-sankarnarayanan",
+      "start": "2023-05-24T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Brahadeesh Sankarnarayanan",
+        "affiliation": ""
+      },
+      "topic": "Analysis & Logic",
+      "title": "A gentle introduction to non-standard analysis: Part II",
+      "abstract": [
+        "Last week, we saw a construction of the hyperreal field $*\\mathbf{R}$ using ultrafilters. In this talk, we will take a first look at the transfer principle, and see some simple ways in which it is used to do non-standard analysis. Some highlights include a non-standard proof of the infinitude of primes, and a non-standard viewpoint on uniform continuity."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 23
+    },
+    {
+      "id": "2023-05-17-brahadeesh-sankarnarayanan",
+      "start": "2023-05-17T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Brahadeesh Sankarnarayanan",
+        "affiliation": ""
+      },
+      "topic": "Analysis & Logic",
+      "title": "A gentle introduction to non-standard analysis: Part I",
+      "abstract": [
+        "In 1960, Abraham Robinson showed that infinitesimal calculus could be put on a rigorous footing, on par with the epsilon–delta formulation. This talk will be a gentle introduction to the non-standard analysis introduced by Robinson. We will look at a construction of the hyperreal field $*\\mathbf{R}$ that uses ultrafilters. We will also discuss the transfer principle, which allows one to move back-and-forth between the \"standard\" reals $\\mathbf{R}$ and the hyperreals $*\\mathbf{R}$."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 22
+    },
+    {
+      "id": "2023-05-10-aditya-dwivedi",
+      "start": "2023-05-10T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Aditya Dwivedi",
+        "affiliation": ""
+      },
+      "topic": "Algebra & Number Theory",
+      "title": "Galois group of $\\mathbf{Q}^{\\mathrm{alg}}$ over $\\mathbf{Q}$",
+      "abstract": [
+        "In this talk we will look at two Galois extensions, $(F_p)^{\\mathrm{alg}}$ over $F_p$ and $\\mathbf{Q}^{\\mathrm{alg}}$ over $\\mathbf{Q}$. We completely determine the Galois group of the first extension, but for $\\mathbf{Q}^{\\mathrm{alg}}$ over $\\mathbf{Q}$ we move down to the \"largest\" abelian extension of $\\mathbf{Q}$ over $\\mathbf{Q}$. We will also see the construction of inverse limits and use that to compute the Galois groups."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 21
+    },
+    {
+      "id": "2023-05-03-soumadeep-bhowmick",
+      "start": "2023-05-03T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Soumadeep Bhowmick",
+        "affiliation": ""
+      },
+      "topic": "Statistics",
+      "title": "Cohen's kappa statistic: A critical appraisal and some modifications",
+      "abstract": [
+        "We will discuss the problem of assessing agreement between two raters while the ratings are given separately in 2-point nominal scale and critically examine some features of Cohen's kappa statistic, widely and extensively used in this context. We point out some undesirable features of Cohen's kappa statistic and, in the process, we will talk about two modified kappa statistics. Properties and features of these statistics are explained with illustrative examples."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 20
+    },
+    {
+      "id": "2023-04-26-priyanka-magar",
+      "start": "2023-04-26T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Priyanka Magar",
+        "affiliation": ""
+      },
+      "topic": "Algebraic Topology",
+      "title": "A brief introduction to the fiber bundle",
+      "abstract": [
+        "The notion of a fiber bundle, its generalisation called fibration with a dual notion cofibration, plays a vital role in computational topology. We begin the talk by introducing the fiber bundle. While discussing examples, we will discuss the famous once-open \"Hopf-invariant one problem\". Further, we see a few special classes of the fiber bundle, called vector and principal bundles. We conclude the talk by discussing fibrations, cofibrations, and their applications."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 19
+    },
+    {
+      "id": "2023-04-19-unnati-nigam",
+      "start": "2023-04-19T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Unnati Nigam",
+        "affiliation": ""
+      },
+      "topic": "Statistics",
+      "title": "Extension of Topp–Leone Distribution",
+      "abstract": [],
+      "note": "Continuation of the previous talk; no separate abstract in the announcement.",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 18
+    },
+    {
+      "id": "2023-04-12-unnati-nigam",
+      "start": "2023-04-12T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Unnati Nigam",
+        "affiliation": ""
+      },
+      "topic": "Statistics",
+      "title": "Extension of Topp–Leone Distribution",
+      "abstract": [
+        "In this talk, we will discuss the extension to the Topp–Leone distribution, using the Generalized DUS transformation. Various desirable statistical properties of the proposed distribution like hazard rate function, moments, entropy, stress-strength reliability etc. will be discussed. Some ways of parameter estimation for the distribution will be presented. A step-by-step algorithm will be discussed to produce a random sample from the distribution followed by some simulation experiments to study the long-term behavior of the estimators. Lastly, we will discuss the application of the proposed distribution by fitting a real-life dataset over some existing distributions in the same range. We will go through all the relevant properties conceptually, followed by their effect on the proposed distribution."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 17
+    },
+    {
+      "id": "2023-04-05-sai-krishna-p-m-s",
+      "start": "2023-04-05T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Sai Krishna P M S",
+        "affiliation": ""
+      },
+      "topic": "Commutative Algebra",
+      "title": "Epimorphism/Embedding problem and the Abhyankar–Moh (AM) Theorem: Part II",
+      "abstract": [
+        "We will continue the previous talk by briefly describing the epimorphism/embedding problem and seeing a proof of the Abhyankar–Moh–Suzuki (AMS) Theorem using the Abhyankar–Moh (AM) Theorem."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 16
+    },
+    {
+      "id": "2023-03-29-sai-krishna-p-m-s",
+      "start": "2023-03-29T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Sai Krishna P M S",
+        "affiliation": ""
+      },
+      "topic": "Commutative Algebra",
+      "title": "Epimorphism/Embedding problem and the Abhyankar–Moh (AM) Theorem: Part I",
+      "abstract": [
+        "Suppose $k$ is a field of characteristic zero. The AM Theorem states that if $k[f,g] = k[X]$, where $f, g$ are two non-constant polynomials in the polynomial ring $k[X]$, then either the degree of $f$ divides the degree of $g$ or vice versa. In this talk, we will see a proof of the AM Theorem due to Nowicki and some applications and generalizations of it."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 15
+    },
+    {
+      "id": "2023-03-15-suraj-panigrahy",
+      "start": "2023-03-15T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Room 216",
+      "speaker": {
+        "name": "Suraj Panigrahy",
+        "affiliation": ""
+      },
+      "topic": "Number Theory & Analysis",
+      "title": "Why Number Theory Loves Analysis",
+      "abstract": [
+        "We will see how some 'basic' results in number theory can be proved using tools of analysis. Surprising, isn't it? We will 'not' prove many results but rather we will see how number theory and analysis are related. We will see a proof-idea of the infinitude of primes using tools of analysis. We will also see 'some' of the following, if time permits:",
+        "1. Addition Problems",
+        "2. Four Square Theorem",
+        "3. Crazy Dice",
+        "4. A splitting problem",
+        "5. An identity of Euler"
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 14
+    },
+    {
+      "id": "2023-03-08-makadiya-deepkumar",
+      "start": "2023-03-08T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Makadiya Deepkumar",
+        "affiliation": ""
+      },
+      "topic": "Representation Theory",
+      "title": "Representations of $\\mathfrak{sl}(2,F)$",
+      "abstract": [
+        "In this talk, we will discuss the representations of $\\mathfrak{sl}(2,F)$. First, I will define all the background that is needed, and then we will proceed to prove the main theorem of the talk."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 13
+    },
+    {
+      "id": "2023-03-01-ankita-dargad",
+      "start": "2023-03-01T15:00:00+05:30",
+      "durationMins": 60,
+      "venue": "Room 105",
+      "speaker": {
+        "name": "Ankita Dargad",
+        "affiliation": ""
+      },
+      "topic": "Combinatorics",
+      "title": "Combinatorial Games",
+      "abstract": [],
+      "note": "Continuation of the previous talk; no separate abstract in the announcement.",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 12
+    },
+    {
+      "id": "2023-02-22-ankita-dargad",
+      "start": "2023-02-22T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Ankita Dargad",
+        "affiliation": ""
+      },
+      "topic": "Combinatorics",
+      "title": "Combinatorial Games",
+      "abstract": [
+        "Combinatorial Game Theory (CGT) studies strategies and mathematics of sequential games with perfect information. It largely covers two-player games that have proper rules and players tries to achieve winning conditions such as chess or tic-tac-toe. This talk will start with playing a game called Nim, then we will introduce the set of short combinatorial games along with partial order and group structure on that set. We will also go through the Fundamental Theorem and some characteristics of short games."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 11
+    },
+    {
+      "id": "2023-02-15-priyabrata-mandal",
+      "start": "2023-02-15T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Priyabrata Mandal",
+        "affiliation": ""
+      },
+      "topic": "Algebra",
+      "title": "Understanding the totally positive field extensions",
+      "abstract": [
+        "This talk will start with the quadratic forms and ordering, semiordering over formally real fields. Later we define totally positive field extensions and will discuss such field extensions. If time permits, we will discuss the pythagorean index of a central simple algebra."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 10
+    },
+    {
+      "id": "2023-02-08-rati-ludhani",
+      "start": "2023-02-08T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Rati Ludhani",
+        "affiliation": ""
+      },
+      "topic": "Coding Theory",
+      "title": "Error correcting codes",
+      "abstract": [
+        "In this talk, we will discuss what are error-correcting codes and how does this theory of codes impact our lives."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 9
+    },
+    {
+      "id": "2023-02-01-umesh-shankar",
+      "start": "2023-02-01T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Umesh Shankar",
+        "affiliation": ""
+      },
+      "topic": "Combinatorics",
+      "title": "Pigeons in unlikely places",
+      "abstract": [],
+      "note": "Continuation of the previous talk; no separate abstract in the announcement.",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 8
+    },
+    {
+      "id": "2023-01-25-umesh-shankar",
+      "start": "2023-01-25T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Umesh Shankar",
+        "affiliation": ""
+      },
+      "topic": "Combinatorics",
+      "title": "Pigeons in unlikely places",
+      "abstract": [
+        "You can run from pigeons but you can never hide. In this talk, we'll speak about housing pigeons in an insufficient number of boxes and the profound mathematical effects that result from it."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 7
+    },
+    {
+      "id": "2023-01-18-suraj-panigrahy",
+      "start": "2023-01-18T14:30:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Suraj Panigrahy",
+        "affiliation": ""
+      },
+      "topic": "Number Theory",
+      "title": "Integers of a Quadratic Number Field",
+      "abstract": [
+        "We will define what is an 'integer' inside a number field. We will see some properties and then we will compute the 'integers' of a Quadratic Number Field. If time permits, we will see discuss more about Quadratic Number Fields."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 6
+    },
+    {
+      "id": "2022-12-09-sai-krishna-p-m-s",
+      "start": "2022-12-09T17:00:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Sai Krishna P M S",
+        "affiliation": ""
+      },
+      "topic": "Commutative Algebra",
+      "title": "The Jacobian conjecture",
+      "abstract": [],
+      "note": "Continuation of the previous talk; no separate abstract in the announcement.",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 5
+    },
+    {
+      "id": "2022-12-02-sai-krishna-p-m-s",
+      "start": "2022-12-02T17:00:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Sai Krishna P M S",
+        "affiliation": ""
+      },
+      "topic": "Commutative Algebra",
+      "title": "The Jacobian conjecture",
+      "abstract": [
+        "The Jacobian conjecture states that given $n$ polynomials in $k[x_1,\\ldots,x_n]$ where $k$ is a field of characteristic zero such that the determinant of the Jacobian of these $n$ polynomials is a non-zero constant then these $n$ polynomials generate the polynomial ring as a $k$-algebra. This is only known for $n = 1$. In this talk, we we will discuss the Jacobian conjecture. We will reformulate the Jacobian conjecture as a version of Rolle's theorem and look at some partial results/reductions related to it."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 4
+    },
+    {
+      "id": "2022-11-25-omkar-javadekar",
+      "start": "2022-11-25T17:00:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
       "speaker": {
         "name": "Omkar Javadekar",
         "affiliation": ""
       },
       "topic": "Algebra",
-      "title": "Two proofs of the Fundamental Theorem of Algebra — I",
+      "title": "Two proofs of the fundamental theorem of algebra",
       "abstract": [],
-      "note": "One of a series of two talks; exact date not available.",
+      "note": "Continuation of the previous talk; no separate abstract in the announcement.",
       "slides": null,
-      "recording": null,
-      "year": 2022,
-      "source": "https://omkarjavadekar.github.io/academics/"
+      "recording": null
     },
     {
-      "id": "2022-omkar-javadekar-fta-2",
-      "start": null,
-      "durationMins": null,
-      "venue": "",
+      "id": "2022-11-11-omkar-javadekar",
+      "start": "2022-11-11T17:00:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
       "speaker": {
         "name": "Omkar Javadekar",
         "affiliation": ""
       },
       "topic": "Algebra",
-      "title": "Two proofs of the Fundamental Theorem of Algebra — II",
-      "abstract": [],
-      "note": "One of a series of two talks; exact date not available.",
+      "title": "Two proofs of the fundamental theorem of algebra",
+      "abstract": [
+        "The Fundamental Theorem of Algebra (FTA) states that every non-constant polynomial with complex coefficients has a complex root. The first \"widely accepted\" proof of the FTA was given by Gauss in 1799, and today many proofs of the theorem are known. In this talk, we will see two elementary proofs of the theorem: one based on techniques from linear algebra which was given by H. Derksen in 2003, and another using basic real analysis. If time permits, we will also see a generalization of the FTA."
+      ],
+      "note": "",
       "slides": null,
       "recording": null,
-      "year": 2022,
-      "source": "https://omkarjavadekar.github.io/academics/"
+      "seminarNumber": 2
+    },
+    {
+      "id": "2022-11-02-madhur-agrawal",
+      "start": "2022-11-02T15:00:00+05:30",
+      "durationMins": 60,
+      "venue": "Ramanujan Hall",
+      "speaker": {
+        "name": "Madhur Agrawal",
+        "affiliation": ""
+      },
+      "topic": "Analysis & Optimization",
+      "title": "Markov Decision Problems (MDPs), or why study Metric Spaces?",
+      "abstract": [
+        "We shall take a look at MDPs, which are Markov chains where at each node you have a choice of transition functions and rewards, and shall examine what optimal policies look like in such a context. We shall look at the Bellman Optimality Operator and how to show its convergence to an optimal policy. This talk is an excerpt from material covered in the course CS 747, by Prof. Shivaram Kalyanakrishnan."
+      ],
+      "note": "",
+      "slides": null,
+      "recording": null,
+      "seminarNumber": 1
     }
   ],
   "organizers": [
