@@ -22,7 +22,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 114
     },
     {
       "id": "2026-10-30-vinay-kumar-sharma",
@@ -40,7 +41,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 113
     },
     {
       "id": "2026-10-23-surjeet-singh",
@@ -60,7 +62,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 112
     },
     {
       "id": "2026-10-16-harshita-agarwal",
@@ -78,7 +81,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 111
     },
     {
       "id": "2026-10-09-ankita-dargad",
@@ -97,7 +101,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 110
     },
     {
       "id": "2026-09-24-samit-pandit",
@@ -115,7 +120,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 109
     },
     {
       "id": "2026-09-11-omkar-ramdas",
@@ -133,7 +139,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 108
     },
     {
       "id": "2026-09-04-madhav-varshney",
@@ -151,7 +158,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 107
     },
     {
       "id": "2026-08-21-aditya-dwivedi",
@@ -171,7 +179,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 106
     },
     {
       "id": "2026-08-14-aditya-khambete",
@@ -189,7 +198,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 105
     },
     {
       "id": "2026-08-05-ankita-parashar",
@@ -207,7 +217,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 104
     },
     {
       "id": "2026-04-15-samiun-ali-molla",
@@ -226,7 +237,8 @@ window.SEMINAR_DATA = {
       "note": "Abstract summary based on the departmental calendar. Host: Suman Kumar Sahoo.",
       "slides": null,
       "recording": null,
-      "source": "https://www.math.iitb.ac.in/webcal/view_entry.php?date=20260415&id=1989"
+      "source": "https://www.math.iitb.ac.in/webcal/view_entry.php?date=20260415&id=1989",
+      "seminarNumber": 103
     },
     {
       "id": "2026-04-02-rajendra-meena",
@@ -244,7 +256,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 102
     },
     {
       "id": "2026-03-26-om-milind-joglekar",
@@ -262,7 +275,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 101
     },
     {
       "id": "2026-03-19-sooraj-ap",
@@ -280,7 +294,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "100th Students’ Seminar post-COVID, according to the announcement.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 100
     },
     {
       "id": "2026-02-18-om-milind-joglekar",
@@ -298,7 +313,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 99
     },
     {
       "id": "2026-02-11-aditya-khambete",
@@ -316,7 +332,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 98
     },
     {
       "id": "2026-02-05-satya-sai-aditya-duggaraju",
@@ -334,7 +351,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 97
     },
     {
       "id": "2026-01-28-poduri-pradyumna-datta",
@@ -352,7 +370,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 96
     },
     {
       "id": "2025-11-07-om-milind-joglekar",
@@ -370,7 +389,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 95
     },
     {
       "id": "2025-11-06-suraj-mishra",
@@ -388,7 +408,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 94
     },
     {
       "id": "2025-10-15-nirav-bhattad",
@@ -406,7 +427,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 93
     },
     {
       "id": "2025-10-10-aditya-dwivedi",
@@ -424,7 +446,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 92
     },
     {
       "id": "2025-09-26-kaushik-khamari",
@@ -442,7 +465,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 91
     },
     {
       "id": "2025-09-12-kaushik-khamari",
@@ -460,7 +484,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 90
     },
     {
       "id": "2025-08-29-vishnu-ravi",
@@ -478,7 +503,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 89
     },
     {
       "id": "2025-05-02-amal-das",
@@ -496,7 +522,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 88
     },
     {
       "id": "2025-04-11-omkar-javadekar",
@@ -514,7 +541,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 87
     },
     {
       "id": "2025-04-04-aditya-dwivedi",
@@ -532,7 +560,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 86
     },
     {
       "id": "2025-03-19-sayed-sadiqul-islam",
@@ -551,7 +580,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 85
     },
     {
       "id": "2025-03-12-soumyadeb-samanta",
@@ -569,7 +599,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 84
     },
     {
       "id": "2025-03-07-pradip-kumar-maity",
@@ -587,7 +618,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 83
     },
     {
       "id": "2025-02-28-aditya-dwivedi",
@@ -605,7 +637,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 82
     },
     {
       "id": "2025-02-21-om-milind-joglekar",
@@ -623,7 +656,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 81
     },
     {
       "id": "2025-02-14-surajit-pal",
@@ -641,7 +675,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 80
     },
     {
       "id": "2025-02-06-om-milind-joglekar",
@@ -659,7 +694,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "Continuation of the preceding talk.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 79
     },
     {
       "id": "2025-01-31-om-milind-joglekar",
@@ -677,7 +713,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 78
     },
     {
       "id": "2025-01-24-lal-bahadur-sahu",
@@ -695,7 +732,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 77
     },
     {
       "id": "2025-01-17-ramdas-omkar-prasad",
@@ -713,7 +751,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 76
     },
     {
       "id": "2025-01-10-amal-das",
@@ -731,7 +770,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 75
     },
     {
       "id": "2024-12-19-manav-batavia",
@@ -749,7 +789,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 74
     },
     {
       "id": "2024-11-28-aditya-dwivedi",
@@ -767,7 +808,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 73
     },
     {
       "id": "2024-11-21-amal-das",
@@ -785,7 +827,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 72
     },
     {
       "id": "2024-11-14-soumyadeb-samanta",
@@ -803,7 +846,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 71
     },
     {
       "id": "2024-11-07-swayam-shashank-chube",
@@ -821,7 +865,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 70
     },
     {
       "id": "2024-11-01-rishi-das",
@@ -839,7 +884,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 69
     },
     {
       "id": "2024-10-24-rajeev-nayan",
@@ -857,7 +903,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 68
     },
     {
       "id": "2024-10-17-sayed-sadiqul-islam",
@@ -873,7 +920,8 @@ window.SEMINAR_DATA = {
       "abstract": [],
       "note": "Continuation of the previous talk; no separate abstract in the announcement.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 67
     },
     {
       "id": "2024-10-10-aditya-dwivedi",
@@ -889,7 +937,8 @@ window.SEMINAR_DATA = {
       "abstract": [],
       "note": "Continuation of the previous talk; no separate abstract in the announcement.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 66
     },
     {
       "id": "2024-10-03-aditya-dwivedi",
@@ -907,7 +956,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 65
     },
     {
       "id": "2024-09-26-sayed-sadiqul-islam",
@@ -927,7 +977,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 64
     },
     {
       "id": "2024-09-19-omkar-javadekar",
@@ -946,7 +997,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 63
     },
     {
       "id": "2024-09-12-surajit-pal",
@@ -965,7 +1017,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 62
     },
     {
       "id": "2024-09-05-debapriya-ojha",
@@ -983,7 +1036,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 61
     },
     {
       "id": "2024-08-29-satyabrata-paul",
@@ -999,7 +1053,8 @@ window.SEMINAR_DATA = {
       "abstract": [],
       "note": "Continuation of the previous talk; no separate abstract in the announcement.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 60
     },
     {
       "id": "2024-08-22-satyabrata-paul",
@@ -1018,7 +1073,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 59
     },
     {
       "id": "2024-08-16-kshitij-sinha",
@@ -1034,7 +1090,8 @@ window.SEMINAR_DATA = {
       "abstract": [],
       "note": "Continuation of the previous talk; no separate abstract in the announcement.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 58
     },
     {
       "id": "2024-07-25-swayam-shashank-chube",
@@ -1052,7 +1109,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 57
     },
     {
       "id": "2024-05-30-rahul-singh-karki",
@@ -1070,7 +1128,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 56
     },
     {
       "id": "2024-05-16-deep-makadiya",
@@ -1088,7 +1147,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "Continuation of the preceding talk.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 55
     },
     {
       "id": "2024-05-09-deep-makadiya",
@@ -1106,7 +1166,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 54
     },
     {
       "id": "2024-04-18-arusha",
@@ -1124,7 +1185,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 53
     },
     {
       "id": "2024-04-12-arusha",
@@ -1142,7 +1204,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 52
     },
     {
       "id": "2024-04-04-aditya-dwivedi",
@@ -1160,7 +1223,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 51
     },
     {
       "id": "2024-03-28-bittu-singh",
@@ -1178,7 +1242,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 50
     },
     {
       "id": "2024-03-21-umesh-shankar",
@@ -1196,7 +1261,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 49
     },
     {
       "id": "2024-03-14-nitin-tomar",
@@ -1214,7 +1280,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "Continuation of the preceding talk.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 48
     },
     {
       "id": "2024-03-07-nitin-tomar",
@@ -1232,7 +1299,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 47
     },
     {
       "id": "2024-02-22-rati-ludhani",
@@ -1250,7 +1318,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "Continuation of the preceding talk.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 46
     },
     {
       "id": "2024-02-15-rati-ludhani",
@@ -1268,7 +1337,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 45
     },
     {
       "id": "2024-02-08-makadiya-deepkumar",
@@ -1286,7 +1356,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 44
     },
     {
       "id": "2024-02-01-mohammed-saad-munaf-qadri",
@@ -1304,7 +1375,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "Continuation of the preceding talk.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 43
     },
     {
       "id": "2024-01-25-mohammed-saad-munaf-qadri",
@@ -1322,7 +1394,8 @@ window.SEMINAR_DATA = {
       ],
       "note": "",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 42
     },
     {
       "id": "2023-11-02-omkar-javadekar",
@@ -2045,7 +2118,8 @@ window.SEMINAR_DATA = {
       "abstract": [],
       "note": "Continuation of the previous talk; no separate abstract in the announcement.",
       "slides": null,
-      "recording": null
+      "recording": null,
+      "seminarNumber": 3
     },
     {
       "id": "2022-11-11-omkar-javadekar",
